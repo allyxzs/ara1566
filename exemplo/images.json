@@ -1,0 +1,32 @@
+{
+  "images": [
+    {
+      "id": "I1",
+      "title": "Studio product shot",
+      "source": "own",
+      "license": "owned",
+      "commercial": true,
+      "people": false,
+      "attributionGiven": true
+    },
+    {
+      "id": "I2",
+      "title": "Street portrait",
+      "source": "web",
+      "license": "unknown",
+      "commercial": true,
+      "people": true,
+      "modelRelease": false,
+      "attributionGiven": false
+    },
+    {
+      "id": "I3",
+      "title": "CC-BY landscape",
+      "source": "stock",
+      "license": "cc-by",
+      "commercial": false,
+      "people": false,
+      "attributionGiven": true
+    }
+  ]
+}
